@@ -7,4 +7,4 @@ El juego es muy simple y el único objetivo es durar lo más que se pueda, ya qu
 La nave cuenta con dos movimientos:
  1. Movimiento vertical y horizontal:
     Este movimiento se realiza con las teclas "W, A , S, D" y en la siguiente imagen se muestra qué hace cada tecla:
-    ![](file:///C:/Users/Jonat/Pictures/move.PNG)
+    ![](//C:/Users/Jonat/Pictures/move.PNG)
