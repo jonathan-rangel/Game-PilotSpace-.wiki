@@ -16,4 +16,4 @@ La nave cuenta con dos movimientos:
 El disparo de la nave se realiza dando click izquierdo con el mouse.
 
 ## Imagen ilustrativa
-![Diagrama de clases](images/DiagramaDeClases.png)
+https://raw.githubusercontent.com/jonathan-rangel/Game-PilotSpace-/master/images/Controls.png
