@@ -15,5 +15,5 @@ La nave cuenta con dos movimientos:
     Este movimiento se hace con el cursor del mouse, lo que se realiza es una rotación sobre el mismo eje de la nave.
 El disparo de la nave se realiza dando click izquierdo con el mouse.
 
-##Imagen ilustrativa
-![Controls](images/Controls.png)
+## Imagen ilustrativa
+![Controls](Ship/images/Controls.png)
